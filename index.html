@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MindScript ✨</title>
+<style>
+  /* Global styles */
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s;
+  }
+  .page {
+    display: none;
+    max-width: 800px;
+    width: 95%;
+    padding: 25px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    overflow-y: auto;
+    max-height: 90vh;
+    text-align: left;
+  }
+  .active {
+    display: block;
+  }
+  h1, h2 {
+    color: #ffe082;
+    text-align: center;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+    margin-bottom: 15px;
+  }
+  h2 {
+    margin-top: 25px;
+    font-size: 1.6rem;
+  }
+  p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-size: 1.1rem;
+  }
+  ul, ol {
+    margin: 18px 0;
+    padding: 15px 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    font-size: 1.07rem;
+  }
+  li {
+    margin-bottom: 12px;
+  }
+  ul li::marker,
+  ol li::marker {
+    color: #ffd600;
+    font-weight: bold;
+  }
+  b {
+    color: #ffe082;
+  }
+  button {
+    background: #ffcc00;
+    color: #5e478a;
+    font-weight: bold;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 1.1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: block;
+  }
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 14px rgba(255,193,7,0.3);
+  }
+  @media (max-width: 600px) {
+    .page {
+      padding: 15px;
+      max-height: 85vh;
+    }
+    h1 {
+      font-size: 1.8rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+    }
+    p, ul, ol {
+      font-size: 1rem;
+    }
+    button {
+      font-size: 1rem;
+      padding: 10px 18px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Intro Page -->
+<div id="intro" class="page active">
+  <h1>Welcome to MindScript ✨</h1>
+  <p>Press <b>Enter</b> or click the button to continue...</p>
+  <button onclick="goHome()">Enter</button>
+</div>
+
+<!-- Home Page -->
+<div id="home" class="page">
+  <h1>MindScript 🖋️</h1>
+  <p>Explore our first article below:</p>
+  <button onclick="showArticle()">📖 Library Article</button>
+</div>
+
+<!-- Article Page -->
+<div id="article" class="page">
+  <h1>Topic: Library</h1>
+  <p>So today I will discuss;</p>
+  <ol>
+    <li>How a Library Should Be</li>
+    <li>How it should not</li>
+    <li>What is it today</li>
+  </ol>
+  <p>So through these three sub agendas I would like to share my insights in order to aware people about what is going with Indian libraries;</p>
+  
+  <h2>1. How a Library Should Be</h2>
+  <p>
+    A library is more than just a collection of books; it is a sanctuary of knowledge, a hub for learning, and a space for personal growth — the growth of you in life and community engagement.
+  </p>
+  <p><b>Community engagement</b> is:</p>
+  <p>
+    Community engagement refers to the process by which a library actively involves, interacts with, and supports the people in its local area. It means creating programs, events, workshops, or activities that encourage the community—students, children, adults, and seniors—to participate, learn, and benefit from the library’s resources.
+  </p>
+  <p>
+    In simpler terms, it’s about connecting the library with the people around it so that the library becomes more than just a place for books—it becomes a center for learning, culture, and collaboration.
+  </p>
+  <p>Example in a library:</p>
+  <ul>
+    <li>Organizing story-telling sessions for children.</li>
+    <li>Hosting book clubs or discussion groups for adults.</li>
+    <li>Conducting workshops on digital skills, research, or career guidance.</li>
+    <li>Inviting local authors for talks or book launches.</li>
+  </ul>
+  <p>
+    This interaction strengthens the relationship between the library and the community, making the library a lively and useful space for everyone.
+  </p>
+  <p>Let’s go ahead;</p>
+  <p>
+    The design, organization, and functioning of a library play a significant role in how effectively it serves its purpose. A well-planned library is one that caters not only to the educational needs of its visitors but also to their comfort, curiosity, and creativity. Here is an in-depth look at how a library should be.
+  </p>
+  <p>Let’s learn more:</p>
+  
+  <ol>
+    <li><b>Spacious and Comfortable Environment:</b> A library should be spacious enough to accommodate readers without feeling crowded. Comfortable seating arrangements are essential, as readers often spend long hours reading or studying. Quiet corners, study tables, lounge areas, and reading nooks can make the environment more inviting. Proper lighting, especially natural light, contributes to a better reading experience, while soft artificial lighting ensures the space remains usable during evening hours.</li>
+    <li><b>Organized Collection of Books:</b> A library should have its books systematically arranged for easy access. Using standard classification systems like the Dewey Decimal Classification (DDC) ensures books are easy to find. Sections should be clearly labeled, such as Fiction, Non-Fiction, Science, History, Biography, Magazines, and Reference. Moreover, digital catalogs can help users quickly locate a book’s availability and position. A library should also regularly update its collection to include new books, journals, and other educational resources.</li>
+    <li><b>Access to Digital Resources:</b> In today’s digital age, a library cannot rely solely on printed books. It should provide access to e-books, online journals, databases, and educational videos. Computers with internet access, Wi-Fi connectivity, and digital learning tools are essential components of a modern library. This helps learners, researchers, and students gain information beyond what is physically available in the library.</li>
+    <li><b>Silence and Discipline:</b> A library is a place for focused learning and reflection. Maintaining silence is crucial. Visitors should be respectful of others, keeping conversations to a minimum. Libraries can have separate zones for group study or discussion, but the primary reading areas should be quiet. Signs reminding people of library etiquette can help maintain a disciplined environment.</li>
+    <li><b>Trained Staff:</b> A library should be managed by knowledgeable and helpful staff. Librarians play a critical role in assisting users in locating books, understanding catalog systems, recommending resources, and teaching research skills. Friendly and approachable staff encourage visitors to use the library more frequently and benefit fully from its resources.</li>
+    <li><b>Inspiring Ambience:</b> A library should be aesthetically pleasing to create a welcoming atmosphere. Wall colors, artwork, indoor plants, and organized shelves contribute to a pleasant environment. Inspirational quotes, bulletin boards with information about authors or book recommendations, and reading events can motivate visitors to explore more.</li>
+    <li><b>Inclusivity and Accessibility:</b> A library should be accessible to everyone, including children, elderly people, and persons with disabilities. Wide aisles, ramps, elevators, and adjustable furniture ensure inclusivity. Special sections for children and young adults with age-appropriate books encourage early reading habits and lifelong learning.</li>
+    <li><b>Programs and Community Engagement:</b> A library should not only store knowledge but also actively promote learning through workshops, reading sessions, author interactions, and educational events. Storytelling sessions for children, book clubs for adults, and seminars on new research or technologies can make a library a community hub for learning and creativity.</li>
+    <li><b>Safety and Cleanliness:</b> Safety and cleanliness are fundamental aspects. Fire safety measures, CCTV surveillance, and proper security personnel ensure the safety of visitors and resources. Cleanliness, including dust-free books and hygienic reading spaces, makes the library an enjoyable and healthy environment.</li>
+    <li><b>Encouraging Lifelong Learning:</b> Ultimately, a library should inspire curiosity and encourage lifelong learning. It should be a place where visitors feel comfortable exploring new subjects, conducting research, or simply enjoying the pleasure of reading. By fostering a love for knowledge, a library fulfills its most important purpose: to enlighten minds and empower individuals.</li>
+  </ol>
+  
+  <h2>Conclusion:</h2>
+  <p>
+    A library is not just a room full of books; it is a dynamic space that nurtures intellect, creativity, and community. By being spacious, organized, digitally equipped, quiet, and inclusive, a library becomes a treasure trove of knowledge for all. It is a place where learning never stops, and where every visitor can discover something new, making it an indispensable part of society.
+  </p>
+  <h2>Note:</h2>
+  <p>
+    From today, make it a habit to visit the library regularly and read at least 1–10 pages of a book daily. This small step can make a big difference in your knowledge, imagination, and overall learning.
+  </p>
+  <h2>Final Note:</h2>
+  <p>
+    Wait for the upcoming part in the future—I will come again with the next two sections of “How it should not.” But until then, enjoy the library, explore its books, and make reading a daily habit. Remember, every page you read today brings you closer to knowledge and wisdom.
+  </p>
+  <button onclick="goHome()">⬅️ Back to Home</button>
+</div>
+
+<script>
+  const intro = document.getElementById('intro');
+  const home = document.getElementById('home');
+  const article = document.getElementById('article');
+  // Enter key support to go from Intro → Home
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && intro.classList.contains('active')) {
+      goHome();
+    }
+  });
+  function goHome() {
+    intro.classList.remove('active');
+    article.classList.remove('active');
+    home.classList.add('active');
+    window.scrollTo(0,0);
+  }
+  function showArticle() {
+    home.classList.remove('active');
+    article.classList.add('active');
+    window.scrollTo(0,0);
+  }
+</script>
+</body>
+</html>
